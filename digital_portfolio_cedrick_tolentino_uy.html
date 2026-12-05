@@ -64,7 +64,7 @@
       #academic,
       #reflections,
       #walkthrough-modal,
-      #link-editor-modal,
+      #slot-editor-modal,
       #toast {
         display: none !important;
       }
@@ -89,7 +89,7 @@
 </head>
 <body class="bg-slate-50 bg-grid-slate text-slate-800 antialiased selection:bg-indigo-100 selection:text-indigo-900">
 
-  <!-- Glassmorphic Sticky Top Navigation Bar -->
+  <!-- 1. STICKY GLASSMORPHIC TOP NAVIGATION BAR -->
   <header class="no-print sticky top-0 z-40 bg-white/80 backdrop-blur-xl border-b border-slate-200/80">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
       <!-- Left Brand Block -->
@@ -128,7 +128,7 @@
     </div>
   </header>
 
-  <!-- HERO SECTION (Aspiring QA Introduction) -->
+  <!-- 2. HERO SECTION -->
   <section id="hero" class="no-print relative overflow-hidden bg-slate-950 text-white border-b border-slate-800">
     <!-- Ambient Gradient Orbs -->
     <div class="pointer-events-none absolute -top-28 -left-24 w-96 h-96 rounded-full bg-indigo-600/25 blur-3xl"></div>
@@ -147,12 +147,12 @@
           Cedrick Tolentino Uy
         </h1>
 
-        <!-- Aspiring QA Intro Paragraph -->
+        <!-- Aspiring QA Subtitle -->
         <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
-          Aspiring Quality Assurance (QA) Specialist &amp; BS Information Systems Practitioner &mdash; Focused on delivering reliable, user-centered web applications through structured manual testing, cross-viewport UI/UX auditing, and SQL data validation, backed by <strong class="text-white font-semibold">436.0 hours</strong> of onsite practicum experience on the <span class="text-indigo-300 font-medium">VetAssist</span> platform at <strong class="text-white font-semibold">Endsofttech Web Solutions</strong>.
+          Aspiring Quality Assurance &amp; Information Systems Specialist &mdash; Showcasing <strong class="text-white font-semibold">436.0 hours</strong> of onsite practicum experience on the <span class="text-indigo-300 font-medium">VetAssist</span> platform at <strong class="text-white font-semibold">Endsofttech Web Solutions</strong>.
         </p>
 
-        <!-- Metadata Pills Row (3 Pills Only) -->
+        <!-- Three Metadata Pills Only -->
         <div class="flex flex-wrap items-center gap-2.5 pt-1">
           <span class="px-3.5 py-1.5 rounded-full bg-slate-900/90 border border-slate-700/80 text-xs font-semibold text-slate-200">
             436.0 Hours Rendered (Onsite)
@@ -165,7 +165,7 @@
           </span>
         </div>
 
-        <!-- CTA Buttons Row -->
+        <!-- Two CTA Buttons -->
         <div class="flex flex-wrap items-center gap-3 pt-2">
           <a href="#resume" class="px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs sm:text-sm font-semibold shadow-glow transition-all">
             View Electronic Resume
@@ -181,7 +181,7 @@
   <!-- MAIN PORTFOLIO CONTENT -->
   <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-20">
 
-    <!-- SECTION 01: ELECTRONIC RESUME -->
+    <!-- 3. SECTION 01: ELECTRONIC RESUME -->
     <section id="resume" class="scroll-mt-24 space-y-6">
       <div class="no-print flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
@@ -216,7 +216,7 @@
           <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-6 border-b border-slate-200">
             <div>
               <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900">Cedrick T. Uy</h3>
-              <p class="text-sm font-semibold text-indigo-600 mt-1">Aspiring Quality Assurance Specialist | BS Information Systems</p>
+              <p class="text-sm font-semibold text-indigo-600 mt-1">Quality Assurance (QA) &amp; Information Systems Specialist</p>
             </div>
             <div class="sm:text-right text-xs sm:text-sm text-slate-600 space-y-1">
               <p class="font-medium text-slate-800">Pasay City, Philippines</p>
@@ -246,10 +246,10 @@
               <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-1">
                 <div>
                   <h5 class="font-display font-bold text-base text-slate-900">Quality Assurance Intern</h5>
-                  <p class="text-xs sm:text-sm font-semibold text-indigo-600">Endsofttech Web Solutions</p>
+                  <p class="text-xs sm:text-sm font-semibold text-indigo-600">Endsofttech Web Solutions &bull; Onsite</p>
                 </div>
                 <div class="sm:text-right text-xs text-slate-600">
-                  <p class="font-bold text-slate-800">Sep 2026 &ndash; Nov 2026 (436.0 Hours)</p>
+                  <p class="font-bold text-slate-800">Sep 2026 &ndash; Nov 2026 &bull; 436.0 Hours</p>
                 </div>
               </div>
 
@@ -283,18 +283,12 @@
             <h4 class="text-[11px] font-bold tracking-widest uppercase text-slate-500">Education</h4>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div class="rounded-xl border border-slate-200/90 bg-white p-4">
-                <div class="flex items-start justify-between gap-2">
-                  <p class="font-display font-bold text-sm sm:text-base text-slate-900">De La Salle-College of Saint Benilde Manila</p>
-                  <span class="shrink-0 text-[11px] font-bold text-slate-500">2023 &ndash; Present</span>
-                </div>
-                <p class="text-xs sm:text-sm text-slate-600 mt-1">Bachelor of Science in Information Systems (BS-IS)</p>
+                <p class="font-display font-bold text-sm sm:text-base text-slate-900">De La Salle-College of Saint Benilde Manila</p>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1">Bachelor of Science in Information Systems (BS-IS) &bull; 2023 &ndash; Present</p>
               </div>
               <div class="rounded-xl border border-slate-200/90 bg-white p-4">
-                <div class="flex items-start justify-between gap-2">
-                  <p class="font-display font-bold text-sm sm:text-base text-slate-900">Saint Paul University Manila</p>
-                  <span class="shrink-0 text-[11px] font-bold text-slate-500">2021 &ndash; 2022</span>
-                </div>
-                <p class="text-xs sm:text-sm text-slate-600 mt-1">Senior High School &mdash; Accountancy, Business and Management (ABM)</p>
+                <p class="font-display font-bold text-sm sm:text-base text-slate-900">Saint Paul University Manila</p>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1">Senior High School &mdash; Accountancy, Business and Management (ABM) &bull; 2021 &ndash; 2022</p>
               </div>
             </div>
           </div>
@@ -305,7 +299,7 @@
 
             <div class="rounded-xl border border-slate-200/90 bg-slate-50/50 p-5 space-y-2.5">
               <div>
-                <h5 class="font-display font-bold text-sm sm:text-base text-slate-900">VetAssist - Veterinary Clinic Management System <span class="text-indigo-600 font-semibold">| Quality Assurance Tester</span></h5>
+                <h5 class="font-display font-bold text-sm sm:text-base text-slate-900">VetAssist - Veterinary Clinic Management System <span class="text-indigo-600 font-semibold">| Quality Assurance Tester (up to v1.60.1)</span></h5>
               </div>
               <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
                 <li>Verified end-to-end user journeys, role-based access controls (Admin, Manager, Staff), and feature updates in a timely manner according to sprint and release schedules.</li>
@@ -361,14 +355,14 @@
       </article>
     </section>
 
-    <!-- SECTION 02: INTERNSHIP LEARNING -->
+    <!-- 4. SECTION 02: INTERNSHIP LEARNING (STRICTLY TEXT-ONLY DESCRIPTIVE CARDS) -->
     <section id="internship" class="no-print scroll-mt-24 space-y-6">
       <div>
         <span class="text-[11px] font-bold tracking-widest uppercase text-indigo-600">SECTION 02</span>
         <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 mt-1">Internship Learning</h2>
       </div>
 
-      <!-- Overview & Interactive Walkthrough Banner -->
+      <!-- Executive Overview Banner Card & Interactive QA Walkthrough Button -->
       <div class="bg-white rounded-2xl border border-slate-200/90 shadow-soft p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
         <div class="space-y-1.5 max-w-3xl">
           <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">Onsite Quality Assurance &amp; System Validation at Endsofttech Web Solutions</h3>
@@ -385,7 +379,7 @@
         </button>
       </div>
 
-      <!-- Category Filter Tabs -->
+      <!-- Category Filter Pills -->
       <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="QA Module Categories">
         <button onclick="filterModules('all', this)" class="filter-btn active px-3.5 py-2 rounded-xl bg-slate-900 text-white text-xs font-semibold transition-colors cursor-pointer">All Modules</button>
         <button onclick="filterModules('payroll', this)" class="filter-btn px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 text-xs font-semibold transition-colors cursor-pointer">Payroll &amp; HR</button>
@@ -395,176 +389,7 @@
         <button onclick="filterModules('uiux', this)" class="filter-btn px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 text-xs font-semibold transition-colors cursor-pointer">UI/UX &amp; Accessibility</button>
       </div>
 
-      <!-- 6 Detailed QA Module Cards Grid -->
-      <div id="modules-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-
-        <!-- Card 1: Payroll & Statutory Computations -->
-        <div data-category="payroll" class="module-card bg-white rounded-2xl border border-slate-200/90 shadow-soft hover:-translate-y-0.5 transition-all overflow-hidden flex flex-col justify-between">
-          <div>
-            <!-- Custom SVG Visual Diagram -->
-            <div class="relative bg-slate-900 p-4 border-b border-slate-800">
-              <img id="preview-img-0" class="hidden w-full h-36 object-cover rounded-lg" alt="Payroll QA Screenshot" />
-              <svg id="svg-diagram-0" class="w-full h-36" viewBox="0 0 320 120" fill="none">
-                <rect x="8" y="8" width="304" height="104" rx="10" fill="#0f172a" stroke="#334155" />
-                <rect x="20" y="20" width="90" height="10" rx="4" fill="#6366f1" />
-                <rect x="20" y="40" width="130" height="26" rx="6" fill="#1e293b" stroke="#334155" />
-                <text x="30" y="56" fill="#e2e8f0" font-size="9" font-family="Inter, sans-serif" font-weight="600">Gross + OT + Night Diff</text>
-                <rect x="165" y="40" width="135" height="26" rx="6" fill="#1e293b" stroke="#334155" />
-                <text x="175" y="56" fill="#94a3b8" font-size="9" font-family="Inter, sans-serif">SSS &bull; PhilHealth &bull; Pag-IBIG</text>
-                <rect x="20" y="76" width="280" height="24" rx="6" fill="#064e3b" stroke="#10b981" />
-                <text x="30" y="91" fill="#a7f3d0" font-size="9" font-family="Inter, sans-serif" font-weight="700">PASS: Net Pay &amp; PDF Payslip Export Verified</text>
-              </svg>
-            </div>
-            <div class="p-5 space-y-2.5">
-              <span class="inline-block px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-bold">Payroll &amp; HR</span>
-              <h3 class="font-display font-bold text-base text-slate-900">Payroll &amp; Statutory Computations</h3>
-              <p class="text-xs text-slate-600 leading-relaxed">
-                Validated attendance log aggregation, overtime/night differential multipliers, service commissions, statutory deductions (SSS, PhilHealth, Pag-IBIG, withholding tax), and printable PDF payslip accuracy.
-              </p>
-            </div>
-          </div>
-          <div class="px-5 pb-5 pt-2">
-            <label class="inline-flex items-center justify-center gap-1.5 w-full px-3 py-2 rounded-xl bg-slate-100 hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 text-xs font-semibold transition-colors cursor-pointer">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-              </svg>
-              <span>Attach Screenshot</span>
-              <input type="file" accept="image/*" class="hidden" onchange="previewModuleScreenshot(event, 0)" />
-            </label>
-          </div>
-        </div>
-
-        <!-- Card 2: FEFO Multi-Batch Inventory Tracking -->
-        <div data-category="inventory" class="module-card bg-white rounded-2xl border border-slate-200/90 shadow-soft hover:-translate-y-0.5 transition-all overflow-hidden flex flex-col justify-between">
-          <div>
-            <div class="relative bg-slate-900 p-4 border-b border-slate-800">
-              <img id="preview-img-1" class="hidden w-full h-36 object-cover rounded-lg" alt="Inventory FEFO QA Screenshot" />
-              <svg id="svg-diagram-1" class="w-full h-36" viewBox="0 0 320 120" fill="none">
-                <rect x="8" y="8" width="304" height="104" rx="10" fill="#0f172a" stroke="#334155" />
-                <rect x="20" y="18" width="135" height="36" rx="6" fill="#1e293b" stroke="#f59e0b" />
-                <text x="28" y="34" fill="#fcd34d" font-size="8.5" font-family="Inter, sans-serif" font-weight="700">Batch A (Exp: Oct 2026)</text>
-                <text x="28" y="46" fill="#cbd5e1" font-size="8" font-family="Inter, sans-serif">Deducted First (FEFO)</text>
-                <rect x="165" y="18" width="135" height="36" rx="6" fill="#1e293b" stroke="#475569" />
-                <text x="173" y="34" fill="#e2e8f0" font-size="8.5" font-family="Inter, sans-serif" font-weight="700">Batch B (Exp: Mar 2027)</text>
-                <text x="173" y="46" fill="#94a3b8" font-size="8" font-family="Inter, sans-serif">Queued Remainder</text>
-                <rect x="20" y="66" width="280" height="34" rx="6" fill="#1e1b4b" stroke="#6366f1" />
-                <text x="30" y="86" fill="#c7d2fe" font-size="9" font-family="Inter, sans-serif" font-weight="600">MySQL Stock Ledger &amp; Low-Stock Alert Synced</text>
-              </svg>
-            </div>
-            <div class="p-5 space-y-2.5">
-              <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[11px] font-bold">Inventory &amp; FEFO</span>
-              <h3 class="font-display font-bold text-base text-slate-900">FEFO Multi-Batch Inventory Tracking</h3>
-              <p class="text-xs text-slate-600 leading-relaxed">
-                Seeded multi-batch pharmaceutical stocks via MySQL to verify First-Expired, First-Out (FEFO) auto-deduction during dispensing, batch expiration warnings, stock adjustments, and supplier restock logs.
-              </p>
-            </div>
-          </div>
-          <div class="px-5 pb-5 pt-2">
-            <label class="inline-flex items-center justify-center gap-1.5 w-full px-3 py-2 rounded-xl bg-slate-100 hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 text-xs font-semibold transition-colors cursor-pointer">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-              </svg>
-              <span>Attach Screenshot</span>
-              <input type="file" accept="image/*" class="hidden" onchange="previewModuleScreenshot(event, 1)" />
-            </label>
-          </div>
-        </div>
-
-        <!-- Card 3: Invoicing & Statement of Account -->
-        <div data-category="finance" class="module-card bg-white rounded-2xl border border-slate-200/90 shadow-soft hover:-translate-y-0.5 transition-all overflow-hidden flex flex-col justify-between">
-          <div>
-            <div class="relative bg-slate-900 p-4 border-b border-slate-800">
-              <img id="preview-img-2" class="hidden w-full h-36 object-cover rounded-lg" alt="Finance & Billing QA Screenshot" />
-              <svg id="svg-diagram-2" class="w-full h-36" viewBox="0 0 320 120" fill="none">
-                <rect x="8" y="8" width="304" height="104" rx="10" fill="#0f172a" stroke="#334155" />
-                <rect x="20" y="20" width="88" height="44" rx="6" fill="#1e293b" stroke="#334155" />
-                <text x="28" y="38" fill="#94a3b8" font-size="8" font-family="Inter, sans-serif">Partial Payment</text>
-                <text x="28" y="52" fill="#e2e8f0" font-size="9" font-family="Inter, sans-serif" font-weight="700">Balance Updated</text>
-                <rect x="116" y="20" width="88" height="44" rx="6" fill="#1e293b" stroke="#334155" />
-                <text x="124" y="38" fill="#94a3b8" font-size="8" font-family="Inter, sans-serif">Cash Tendered</text>
-                <text x="124" y="52" fill="#e2e8f0" font-size="9" font-family="Inter, sans-serif" font-weight="700">Change Computed</text>
-                <rect x="212" y="20" width="88" height="44" rx="6" fill="#1e293b" stroke="#334155" />
-                <text x="220" y="38" fill="#94a3b8" font-size="8" font-family="Inter, sans-serif">VAT / Discounts</text>
-                <text x="220" y="52" fill="#e2e8f0" font-size="9" font-family="Inter, sans-serif" font-weight="700">Totals Rounded</text>
-                <rect x="20" y="74" width="280" height="26" rx="6" fill="#064e3b" stroke="#10b981" />
-                <text x="30" y="90" fill="#a7f3d0" font-size="9" font-family="Inter, sans-serif" font-weight="700">Statement of Account (SOA) &amp; Receipt Verified</text>
-              </svg>
-            </div>
-            <div class="p-5 space-y-2.5">
-              <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold">Finance &amp; Billing</span>
-              <h3 class="font-display font-bold text-base text-slate-900">Invoicing &amp; Statement of Account</h3>
-              <p class="text-xs text-slate-600 leading-relaxed">
-                Tested itemized service and product billing, discount rules, partial payments, cash overpayment change calculation, Statement of Account (SOA) running balances, and Excel/PDF financial exports.
-              </p>
-            </div>
-          </div>
-          <div class="px-5 pb-5 pt-2">
-            <label class="inline-flex items-center justify-center gap-1.5 w-full px-3 py-2 rounded-xl bg-slate-100 hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 text-xs font-semibold transition-colors cursor-pointer">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-              </svg>
-              <span>Attach Screenshot</span>
-              <input type="file" accept="image/*" class="hidden" onchange="previewModuleScreenshot(event, 2)" />
-            </label>
-          </div>
-        </div>
-
-        <!-- Card 4: Clinical & Medical Records Workflow -->
-        <div data-category="medical" class="module-card bg-white rounded-2xl border border-slate-200/90 shadow-soft hover:-translate-y-0.5 transition-all overflow-hidden flex flex-col justify-between">
-          <div>
-            <div class="relative bg-slate-900 p-4 border-b border-slate-800">
-              <img id="preview-img-3" class="hidden w-full h-36 object-cover rounded-lg" alt="Medical Records QA Screenshot" />
-              <svg id="svg-diagram-3" class="w-full h-36" viewBox="0 0 320 120" fill="none">
-                <rect x="8" y="8" width="304" height="104" rx="10" fill="#0f172a" stroke="#334155" />
-                <rect x="20" y="20" width="84" height="40" rx="6" fill="#1e293b" stroke="#38bdf8" />
-                <text x="28" y="38" fill="#7dd3fc" font-size="8.5" font-family="Inter, sans-serif" font-weight="700">SOAP Notes</text>
-                <text x="28" y="50" fill="#cbd5e1" font-size="8" font-family="Inter, sans-serif">Vitals &amp; Diagnosis</text>
-                <rect x="118" y="20" width="84" height="40" rx="6" fill="#1e293b" stroke="#38bdf8" />
-                <text x="126" y="38" fill="#7dd3fc" font-size="8.5" font-family="Inter, sans-serif" font-weight="700">Prescriptions</text>
-                <text x="126" y="50" fill="#cbd5e1" font-size="8" font-family="Inter, sans-serif">Dosage &amp; Rx PDF</text>
-                <rect x="216" y="20" width="84" height="40" rx="6" fill="#1e293b" stroke="#38bdf8" />
-                <text x="224" y="38" fill="#7dd3fc" font-size="8.5" font-family="Inter, sans-serif" font-weight="700">Vaccinations</text>
-                <text x="224" y="50" fill="#cbd5e1" font-size="8" font-family="Inter, sans-serif">Next Due Date</text>
-                <rect x="20" y="72" width="280" height="28" rx="6" fill="#1e1b4b" stroke="#818cf8" />
-                <text x="30" y="89" fill="#e0e7ff" font-size="9" font-family="Inter, sans-serif" font-weight="600">Patient History &amp; Lab Attachments Persisted</text>
-              </svg>
-            </div>
-            <div class="p-5 space-y-2.5">
-              <span class="inline-block px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-700 text-[11px] font-bold">Medical &amp; Appointments</span>
-              <h3 class="font-display font-bold text-base text-slate-900">Clinical &amp; Medical Records Workflow</h3>
-              <p class="text-xs text-slate-600 leading-relaxed">
-                Verified patient SOAP consultation entries, vitals validation, vaccination booster schedules, prescription generation, diagnostic file uploads, and relational foreign-key integrity in MySQL.
-              </p>
-            </div>
-          </div>
-          <div class="px-5 pb-5 pt-2">
-            <label class="inline-flex items-center justify-center gap-1.5 w-full px-3 py-2 rounded-xl bg-slate-100 hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 text-xs font-semibold transition-colors cursor-pointer">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-              </svg>
-              <span>Attach Screenshot</span>
-              <input type="file" accept="image/*" class="hidden" onchange="previewModuleScreenshot(event, 3)" />
-            </label>
-          </div>
-        </div>
-
-        <!-- Card 5: Appointment Scheduling & Queue Logic -->
-        <div data-category="medical" class="module-card bg-white rounded-2xl border border-slate-200/90 shadow-soft hover:-translate-y-0.5 transition-all overflow-hidden flex flex-col justify-between">
-          <div>
-            <div class="relative bg-slate-900 p-4 border-b border-slate-800">
-              <img id="preview-img-4" class="hidden w-full h-36 object-cover rounded-lg" alt="Appointments Queue QA Screenshot" />
-              <svg id="svg-diagram-4" class="w-full h-36" viewBox="0 0 320 120" fill="none">
-                <rect x="8" y="8" width="304" height="104" rx="10" fill="#0f172a" stroke="#334155" />
-                <rect x="20" y="20" width="85" height="32" rx="6" fill="#1e293b" stroke="#6366f1" />
-                <text x="34" y="39" fill="#c7d2fe" font-size="9" font-family="Inter, sans-serif" font-weight="700">Scheduled</text>
-                <path d="M108 36H118" stroke="#64748b" stroke-width="2" />
-                <rect x="118" y="20" width="85" height="32" rx="6" fill="#1e293b" stroke="#f59e0b" />
-                <text x="132" y="39" fill="#fde68a" font-size="9" font-family="Inter, sans-serif" font-weight="700">Checked-In</text>
-                <path d="M206 36H216" stroke="#64748b" stroke-width="2" />
-                <rect x="216" y="20" width="84" height="32" rx="6" fill="#064e3b" stroke="#10b981" />
-                <text x="232" y="39" fill="#a7f3d0" font-size="9" font-family="Inter, sans-serif" font-weight="700">Completed</text>
-                <rect x="20" y="66" width="280" height="34" rx="6" fill="#1e293b" stroke="#475569" />
-      <!-- 6 Text-Only QA Module Cards Grid -->
+      <!-- Clean 3-Column Responsive Grid of 6 Text-Only Descriptive Cards -->
       <div id="modules-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
         <!-- Card 1: Payroll & Statutory Computations -->
@@ -572,7 +397,7 @@
           <span class="inline-block px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-bold">Payroll &amp; HR</span>
           <h3 class="font-display font-bold text-base text-slate-900">Payroll &amp; Statutory Computations</h3>
           <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            Validated attendance log aggregation, overtime and night differential multipliers, service commissions, statutory deductions (SSS, PhilHealth, Pag-IBIG, withholding tax), and printable PDF payslip accuracy.
+            Validated attendance log aggregation, overtime and night differential multipliers, service commissions, statutory deductions (SSS, PhilHealth, Pag-IBIG, withholding tax), and dynamic printable PDF payslip accuracy across production releases.
           </p>
         </div>
 
@@ -581,7 +406,7 @@
           <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[11px] font-bold">Inventory &amp; FEFO</span>
           <h3 class="font-display font-bold text-base text-slate-900">FEFO Multi-Batch Inventory Tracking</h3>
           <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            Seeded multi-batch pharmaceutical stocks via MySQL to verify First-Expired, First-Out (FEFO) auto-deduction during dispensing, batch expiration warnings, stock adjustments, and supplier restock logs.
+            Seeded multi-batch pharmaceutical stocks in MySQL to verify First-Expired, First-Out (FEFO) auto-deduction during dispensing, batch expiration warnings, stock adjustments, default unit pricing on portioned items in Purchase Orders, and supplier restock logs.
           </p>
         </div>
 
@@ -590,7 +415,7 @@
           <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold">Finance &amp; Billing</span>
           <h3 class="font-display font-bold text-base text-slate-900">Invoicing &amp; Statement of Account</h3>
           <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            Tested itemized service and product billing, discount rules, partial payments, cash overpayment change calculation, Statement of Account (SOA) running balances, and Excel/PDF financial exports.
+            Tested itemized service and product billing, discount rules, partial payments, cash overpayment change calculation, Statement of Account (SOA) running balances and line-item timestamp integrity, payment status accuracy, and Excel/PDF financial exports.
           </p>
         </div>
 
@@ -599,7 +424,7 @@
           <span class="inline-block px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-700 text-[11px] font-bold">Medical &amp; Appointments</span>
           <h3 class="font-display font-bold text-base text-slate-900">Clinical &amp; Medical Records Workflow</h3>
           <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            Verified patient SOAP consultation entries, vitals validation, vaccination booster schedules, prescription generation, diagnostic file uploads, and relational foreign-key integrity in MySQL.
+            Verified patient SOAP consultation entries, vitals validation, vaccination booster schedules, prescription generation, diagnostic file attachments, role-based access controls (Admin, Manager, Staff), and relational foreign-key integrity in MySQL.
           </p>
         </div>
 
@@ -608,7 +433,7 @@
           <span class="inline-block px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-700 text-[11px] font-bold">Medical &amp; Appointments</span>
           <h3 class="font-display font-bold text-base text-slate-900">Appointment Scheduling &amp; Queue Logic</h3>
           <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            Tested calendar time-slot booking, overlapping veterinarian schedule conflict prevention, walk-in queue status transitions, and automated status filtering across daily clinic views.
+            Tested calendar time-slot booking, overlapping veterinarian schedule conflict prevention, walk-in queue status transitions, and automated status filtering across daily clinic workflows.
           </p>
         </div>
 
@@ -617,30 +442,30 @@
           <span class="inline-block px-2.5 py-0.5 rounded-full bg-violet-50 text-violet-700 text-[11px] font-bold">UI/UX &amp; Accessibility</span>
           <h3 class="font-display font-bold text-base text-slate-900">Cross-Viewport UI/UX &amp; Keyboard Accessibility</h3>
           <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            Audited responsive layouts across desktop, tablet, and mobile viewports using browser DevTools, resolving clipped modals, overlapping buttons, missing toast alerts, and keyboard Tab focus order traps.
+            Audited responsive layouts across desktop, tablet, and mobile viewports, resolving unspaced text overflow, mobile dropdown clipping, redundant sort options, multi-step modal state synchronization issues, and keyboard Tab/Shift+Tab focus-order navigation skips.
           </p>
         </div>
 
       </div>
     </section>
 
-    <!-- SECTION 03: EXEMPLARY ACADEMIC WORK -->
+    <!-- 5. SECTION 03: EXEMPLARY ACADEMIC WORK -->
     <section id="academic" class="no-print scroll-mt-24 space-y-6">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
           <span class="text-[11px] font-bold tracking-widest uppercase text-indigo-600">SECTION 03</span>
           <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 mt-1">Exemplary Academic Work</h2>
         </div>
-        <button onclick="addAcademicSlot()" class="self-start sm:self-auto px-3.5 py-2 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 text-xs font-semibold shadow-sm transition-colors cursor-pointer">
-          + Add Work Slot
+        <button onclick="resetAcademicSlots()" class="self-start sm:self-auto px-3.5 py-2 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-700 text-xs font-semibold shadow-sm transition-colors cursor-pointer">
+          Reset Slots
         </button>
       </div>
 
-      <!-- 3 Clean "To Be Added" Dashed Placeholder Cards -->
+      <!-- 3-Card Grid of Editable "To Be Added" Slots -->
       <div id="academic-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
     </section>
 
-    <!-- SECTION 04: REFLECTIONS ON COLLEGE LIFE -->
+    <!-- 6. SECTION 04: REFLECTIONS ON COLLEGE LIFE -->
     <section id="reflections" class="no-print scroll-mt-24 space-y-6">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
@@ -648,42 +473,42 @@
           <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 mt-1">Reflections on College Life</h2>
         </div>
         <button onclick="saveReflectionsDraft()" class="self-start sm:self-auto inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold shadow-sm transition-colors cursor-pointer">
-          Save Reflections Draft
+          Save Reflections
         </button>
       </div>
 
-      <!-- 4 Clean Editable Reflection Cards -->
+      <!-- Structured Reflection Cards with Editable Textareas -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div class="bg-white rounded-2xl border border-slate-200/90 shadow-soft p-5 space-y-2.5">
           <div class="flex items-center justify-between">
-            <h3 class="font-display font-bold text-base text-slate-900">Lessons Learned from College Life</h3>
+            <h3 class="font-display font-bold text-base text-slate-900">BS-IS Academic Foundation</h3>
             <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[11px] font-bold">To Be Added</span>
           </div>
-          <textarea id="refl-lessons" rows="4" placeholder="To Be Added — Enter key takeaways from your BS Information Systems coursework, teamwork, and self-study habits..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
+          <textarea id="refl-foundation" rows="4" placeholder="To Be Added — Reflect on how your BS Information Systems coursework, systems analysis, and collaborative projects prepared you for real-world software delivery..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
         </div>
 
         <div class="bg-white rounded-2xl border border-slate-200/90 shadow-soft p-5 space-y-2.5">
           <div class="flex items-center justify-between">
-            <h3 class="font-display font-bold text-base text-slate-900">Career Goals</h3>
+            <h3 class="font-display font-bold text-base text-slate-900">Internship Transition &amp; Growth</h3>
             <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[11px] font-bold">To Be Added</span>
           </div>
-          <textarea id="refl-goals" rows="4" placeholder="To Be Added — Outline your short-term and long-term career goals in Quality Assurance, Software Testing, and Information Systems..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
+          <textarea id="refl-transition" rows="4" placeholder="To Be Added — Share key lessons from transitioning from classroom concepts to 436.0 hours of onsite QA testing on VetAssist at Endsofttech Web Solutions..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
         </div>
 
         <div class="bg-white rounded-2xl border border-slate-200/90 shadow-soft p-5 space-y-2.5">
           <div class="flex items-center justify-between">
-            <h3 class="font-display font-bold text-base text-slate-900">Personal Commitment Statements</h3>
+            <h3 class="font-display font-bold text-base text-slate-900">Career Readiness &amp; QA Goals</h3>
             <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[11px] font-bold">To Be Added</span>
           </div>
-          <textarea id="refl-commitment" rows="4" placeholder="To Be Added — Write your commitment to continuous learning, software quality advocacy, and ethical professional standards..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
+          <textarea id="refl-readiness" rows="4" placeholder="To Be Added — Outline your career goals as an aspiring Quality Assurance & Information Systems specialist and your commitment to software quality..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
         </div>
 
         <div class="bg-white rounded-2xl border border-slate-200/90 shadow-soft p-5 space-y-2.5">
           <div class="flex items-center justify-between">
-            <h3 class="font-display font-bold text-base text-slate-900">Next Steps</h3>
+            <h3 class="font-display font-bold text-base text-slate-900">Next Steps &amp; Continuous Learning</h3>
             <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[11px] font-bold">To Be Added</span>
           </div>
-          <textarea id="refl-nextsteps" rows="4" placeholder="To Be Added — Detail your immediate post-practicum milestones, certifications, and transition into the IT industry..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
+          <textarea id="refl-nextsteps" rows="4" placeholder="To Be Added — Detail your post-practicum milestones, automation testing roadmap, and transition into the IT industry..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
         </div>
       </div>
     </section>
@@ -696,15 +521,15 @@
     </div>
   </footer>
 
-  <!-- Interactive QA Walkthrough Modal -->
-  <div id="walkthrough-modal" class="no-print hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+  <!-- 7. INTERACTIVE QA WALKTHROUGH MODAL -->
+  <div id="walkthrough-modal" onclick="handleModalBackdropClick(event, 'walkthrough-modal')" class="no-print hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-white rounded-2xl max-w-2xl w-full border border-slate-200 shadow-2xl overflow-hidden">
       <div class="bg-slate-900 text-white px-6 py-4 flex items-center justify-between">
         <div>
           <span class="text-[10px] font-bold uppercase tracking-widest text-indigo-400">Endsofttech Web Solutions &bull; QA Workflow</span>
           <h3 class="font-display font-bold text-base sm:text-lg">End-to-End QA Execution Walkthrough</h3>
         </div>
-        <button onclick="closeWalkthroughModal()" class="text-slate-400 hover:text-white text-xl leading-none cursor-pointer">&times;</button>
+        <button onclick="closeWalkthroughModal()" aria-label="Close Walkthrough Modal" class="text-slate-400 hover:text-white text-2xl leading-none px-2 py-1 cursor-pointer">&times;</button>
       </div>
 
       <div class="p-6 space-y-5">
@@ -728,33 +553,33 @@
     </div>
   </div>
 
-  <!-- Custom Slot Editor Modal (For Academic Work Slots) -->
-  <div id="link-editor-modal" class="no-print hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+  <!-- Inline Slot Editor Modal (Section 03) -->
+  <div id="slot-editor-modal" onclick="handleModalBackdropClick(event, 'slot-editor-modal')" class="no-print hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-white rounded-2xl max-w-lg w-full border border-slate-200 shadow-2xl overflow-hidden">
       <div class="bg-slate-900 text-white px-6 py-4 flex items-center justify-between">
         <h3 class="font-display font-bold text-base">Edit Exemplary Academic Work Slot</h3>
-        <button onclick="closeLinkEditor()" class="text-slate-400 hover:text-white text-xl leading-none cursor-pointer">&times;</button>
+        <button onclick="closeSlotEditor()" aria-label="Close Slot Editor" class="text-slate-400 hover:text-white text-2xl leading-none px-2 py-1 cursor-pointer">&times;</button>
       </div>
       <div class="p-6 space-y-4">
         <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">Project / Work Title</label>
-          <input id="slot-title-input" type="text" placeholder="e.g., Capstone Project / Systems Integration Case Study" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <label class="block text-xs font-bold text-slate-700 mb-1">Project / Artifact Title</label>
+          <input id="slot-title-input" type="text" placeholder="e.g., ParkWatch Capstone System / Systems Integration Case Study" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
         </div>
         <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">Course / Category</label>
-          <input id="slot-type-input" type="text" placeholder="e.g., Individual Work / Group Capstone" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <label class="block text-xs font-bold text-slate-700 mb-1">Course / Work Type</label>
+          <input id="slot-type-input" type="text" placeholder="e.g., Academic Capstone / Individual Coursework" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
         </div>
         <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">Description</label>
-          <textarea id="slot-desc-input" rows="3" placeholder="Briefly describe the project scope, tools used, and key outcomes..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Summary &amp; Key Contributions</label>
+          <textarea id="slot-desc-input" rows="3" placeholder="Describe the system objectives, methodology, and your role..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
         </div>
         <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">External URL Hyperlink</label>
-          <input id="link-editor-input" type="url" placeholder="https://drive.google.com/..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <label class="block text-xs font-bold text-slate-700 mb-1">External Artifact URL (Optional)</label>
+          <input id="slot-url-input" type="url" placeholder="https://drive.google.com/..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
         </div>
       </div>
       <div class="bg-slate-50 px-6 py-3.5 border-t border-slate-200 flex justify-end gap-2">
-        <button onclick="closeLinkEditor()" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-xs font-semibold hover:bg-slate-100 cursor-pointer">Cancel</button>
+        <button onclick="closeSlotEditor()" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-xs font-semibold hover:bg-slate-100 cursor-pointer">Cancel</button>
         <button onclick="saveSlotEditor()" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-500 cursor-pointer">Save Slot</button>
       </div>
     </div>
@@ -797,7 +622,7 @@
       });
     });
 
-    // --- Internship Module Category Filtering ---
+    // --- Section 02: Internship Module Category Filtering ---
     function filterModules(category, btn) {
       document.querySelectorAll('.filter-btn').forEach((b) => {
         b.classList.remove('active', 'bg-slate-900', 'text-white');
@@ -812,32 +637,37 @@
       });
     }
 
-    // --- Interactive QA Walkthrough Modal ---
+    // --- Interactive QA Walkthrough Modal (5 Stages) ---
     const walkthroughStages = [
       {
+        stepLabel: '01 Test Planning',
         badge: 'Stage 01 • Test Planning',
         title: 'Requirement Review & Test Case Design',
         summary: 'Analyze sprint acceptance criteria, user workflows, and business rules across VetAssist modules (Payroll, Inventory, Finances, and Clinical Records) to map positive, negative, and boundary test scenarios.'
       },
       {
-        badge: 'Stage 02 • SQL Data Seeding',
+        stepLabel: '02 Test Data & Environment Setup',
+        badge: 'Stage 02 • Test Data & Environment Setup',
         title: 'MySQL Schema Inspection & Edge-Case Data Seeding',
-        summary: 'Inspect relational tables and execute MySQL queries in the local environment to seed realistic test records—such as multi-batch expiring inventory items, partial invoices, and multi-shift attendance logs.'
+        summary: 'Inspect relational tables and execute MySQL queries to seed realistic test records—such as multi-batch expiring inventory items, partial invoices, and multi-shift attendance logs.'
       },
       {
-        badge: 'Stage 03 • Execution & UI/UX Audit',
+        stepLabel: '03 Test Execution & UI/UX Auditing',
+        badge: 'Stage 03 • Test Execution & UI/UX Auditing',
         title: 'Functional, Cross-Viewport & Accessibility Testing',
-        summary: 'Execute test suites across desktop, tablet, and mobile viewports using Chrome/Opera GX DevTools, verifying responsive alignment, keyboard Tab focus trapping, and PDF/Excel export accuracy.'
+        summary: 'Execute manual functional, exploratory, and regression test suites across desktop, tablet, and mobile viewports, verifying responsive alignment, keyboard Tab/Shift+Tab focus order, and PDF/Excel export accuracy.'
       },
       {
-        badge: 'Stage 04 • Standardized Jira Reporting',
-        title: 'Structured Defect Documentation',
-        summary: 'Log reproducible bug tickets in Jira containing a clear Summary, Impact, Expected Behaviour, Actual Behaviour, numbered Steps to Reproduce, Viewport/Environment details, and annotated screenshots.'
+        stepLabel: '04 Structured Bug & Feature Reporting',
+        badge: 'Stage 04 • Structured Bug & Feature Reporting',
+        title: 'Defect & Feature Specification Documentation',
+        summary: 'Author structured bug reports and feature improvement specifications in Jira containing clear reproduction steps, environment details, expected vs. actual behavior, and UX enhancement proposals.'
       },
       {
-        badge: 'Stage 05 • Regression Sign-Off',
-        title: 'Developer Fix Verification & Sprint Regression',
-        summary: 'Retest resolved tickets once fixes are deployed, run targeted regression checks on connected modules to confirm zero side effects, and sign off features for release up to VetAssist v1.60.1.'
+        stepLabel: '05 Verification & Regression',
+        badge: 'Stage 05 • Verification & Regression',
+        title: 'Developer Fix Verification & Release Regression',
+        summary: 'Retest resolved tickets once fixes are deployed, run targeted regression checks across connected modules to confirm zero side effects, and sign off updates up to VetAssist v1.60.1.'
       }
     ];
 
@@ -864,8 +694,8 @@
       const stage = walkthroughStages[currentWalkthroughIdx];
       const bar = document.getElementById('wt-steps-bar');
       bar.innerHTML = walkthroughStages.map((s, i) => `
-        <button onclick="currentWalkthroughIdx=${i};renderWalkthroughStage();" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition-colors cursor-pointer ${i === currentWalkthroughIdx ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}">
-          0${i + 1}
+        <button onclick="currentWalkthroughIdx=${i};renderWalkthroughStage();" class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold transition-colors cursor-pointer ${i === currentWalkthroughIdx ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}">
+          ${s.stepLabel}
         </button>
       `).join('');
 
@@ -887,84 +717,81 @@
       }
     }
 
-    // --- Section 03: Exemplary Academic Work ("To Be Added" Slots) ---
-    const defaultAcademicSlots = [
-      {
-        title: 'Academic Work #1 (To Be Added)',
-        type: 'Individual / Group Work',
-        desc: 'To Be Added — Click "Edit Slot & Link" to enter your Capstone Project, Case Study, Class Report, or Website Design details and external link.',
-        url: '',
-        fileName: ''
-      },
-      {
-        title: 'Academic Work #2 (To Be Added)',
-        type: 'Individual / Group Work',
-        desc: 'To Be Added — Click "Edit Slot & Link" to add your project title, course summary, and accessible Google Drive or live website link.',
-        url: '',
-        fileName: ''
-      },
-      {
-        title: 'Academic Work #3 (To Be Added)',
-        type: 'Individual / Group Work',
-        desc: 'To Be Added — Click "Edit Slot & Link" whenever you are ready to populate this academic portfolio slot.',
-        url: '',
-        fileName: ''
+    // --- Modal Backdrop Click & Escape Key Support ---
+    function handleModalBackdropClick(event, modalId) {
+      if (event.target.id === modalId) {
+        document.getElementById(modalId).classList.add('hidden');
       }
-    ];
+    }
 
-    let academicSlots = JSON.parse(localStorage.getItem('cedrick_academic_slots_v2') || 'null') || defaultAcademicSlots;
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        closeWalkthroughModal();
+        closeSlotEditor();
+        closeMobileMenu();
+      }
+    });
+
+    // --- Section 03: Exemplary Academic Work ("To Be Added" Slots) ---
+    const ACADEMIC_STORAGE_KEY = 'cedrick_academic_slots_v3';
+
+    function getDefaultAcademicSlots() {
+      return [
+        {
+          title: 'Academic Work #1 (To Be Added)',
+          type: 'Individual / Group Coursework',
+          desc: 'To Be Added — Click "Edit Slot" to enter your Capstone Project, Case Study, Systems Analysis Report, or Web Application details.',
+          url: ''
+        },
+        {
+          title: 'Academic Work #2 (To Be Added)',
+          type: 'Individual / Group Coursework',
+          desc: 'To Be Added — Click "Edit Slot" to document your course deliverable summary, methodologies applied, and artifact link.',
+          url: ''
+        },
+        {
+          title: 'Academic Work #3 (To Be Added)',
+          type: 'Individual / Group Coursework',
+          desc: 'To Be Added — Click "Edit Slot" whenever you are ready to populate this academic portfolio slot.',
+          url: ''
+        }
+      ];
+    }
+
+    let academicSlots = JSON.parse(localStorage.getItem(ACADEMIC_STORAGE_KEY) || 'null') || getDefaultAcademicSlots();
 
     function renderAcademicGrid() {
       const grid = document.getElementById('academic-grid');
-      grid.innerHTML = academicSlots.map((slot, idx) => `
-        <div class="bg-white rounded-2xl border-2 border-dashed border-slate-300 hover:border-indigo-400 transition-all p-6 flex flex-col justify-between space-y-5">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between gap-2">
-              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">${slot.type || 'Academic Work'}</span>
-              <span class="px-2.5 py-0.5 rounded-full ${slot.url || slot.fileName ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-800'} text-[11px] font-bold">
-                ${slot.url || slot.fileName ? 'Attached' : 'To Be Added'}
-              </span>
+      grid.innerHTML = academicSlots.map((slot, idx) => {
+        const isPopulated = Boolean(slot.url || !slot.title.includes('(To Be Added)'));
+        return `
+          <div class="bg-white rounded-2xl border-2 border-dashed border-slate-300 hover:border-indigo-400 transition-all p-6 flex flex-col justify-between space-y-5">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">${slot.type || 'Academic Work'}</span>
+                <span class="px-2.5 py-0.5 rounded-full ${isPopulated ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-800'} text-[11px] font-bold">
+                  ${isPopulated ? 'Updated' : 'To Be Added'}
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">${slot.title}</h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${slot.desc}</p>
             </div>
-            <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">${slot.title}</h3>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${slot.desc}</p>
-            ${slot.fileName ? `<p class="text-xs font-semibold text-indigo-700 bg-indigo-50 px-3 py-1.5 rounded-lg">File: ${slot.fileName}</p>` : ''}
-          </div>
-          <div class="pt-4 border-t border-slate-100 space-y-2">
-            <div class="flex items-center gap-2">
-              <button onclick="openSlotEditor(${idx})" class="flex-1 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold transition-colors cursor-pointer">
-                Edit Slot &amp; Link
+            <div class="pt-4 border-t border-slate-100 space-y-2">
+              <button onclick="openSlotEditor(${idx})" class="w-full px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold transition-colors cursor-pointer">
+                Edit Slot
               </button>
-              <label class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold transition-colors cursor-pointer">
-                <span>Attach File</span>
-                <input type="file" class="hidden" onchange="attachAcademicFile(event, ${idx})" />
-              </label>
+              ${slot.url ? `<a href="${slot.url}" target="_blank" rel="noopener noreferrer" class="block w-full text-center px-3.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 text-xs font-bold transition-colors">View Artifact Link &#8599;</a>` : ''}
             </div>
-            ${slot.url ? `<a href="${slot.url}" target="_blank" rel="noopener noreferrer" class="block w-full text-center px-3.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 text-xs font-bold transition-colors">Open External Link &#8599;</a>` : ''}
           </div>
-        </div>
-      `).join('');
+        `;
+      }).join('');
     }
 
-    function addAcademicSlot() {
-      academicSlots.push({
-        title: `Academic Work #${academicSlots.length + 1} (To Be Added)`,
-        type: 'Individual / Group Work',
-        desc: 'To Be Added — Click "Edit Slot & Link" to enter your project details, file attachment, and external link.',
-        url: '',
-        fileName: ''
-      });
-      localStorage.setItem('cedrick_academic_slots_v2', JSON.stringify(academicSlots));
+    function resetAcademicSlots() {
+      academicSlots = getDefaultAcademicSlots();
+      localStorage.setItem(ACADEMIC_STORAGE_KEY, JSON.stringify(academicSlots));
       renderAcademicGrid();
-      showToast('Added new Academic Work placeholder slot.');
-    }
-
-    function attachAcademicFile(event, idx) {
-      const file = event.target.files[0];
-      if (!file) return;
-      academicSlots[idx].fileName = file.name;
-      localStorage.setItem('cedrick_academic_slots_v2', JSON.stringify(academicSlots));
-      renderAcademicGrid();
-      showToast(`Attached "${file.name}" to slot.`);
+      showToast('Academic work slots reset to default.');
     }
 
     let editingIndex = null;
@@ -975,12 +802,12 @@
       document.getElementById('slot-title-input').value = item.title || '';
       document.getElementById('slot-type-input').value = item.type || '';
       document.getElementById('slot-desc-input').value = item.desc || '';
-      document.getElementById('link-editor-input').value = item.url || '';
-      document.getElementById('link-editor-modal').classList.remove('hidden');
+      document.getElementById('slot-url-input').value = item.url || '';
+      document.getElementById('slot-editor-modal').classList.remove('hidden');
     }
 
-    function closeLinkEditor() {
-      document.getElementById('link-editor-modal').classList.add('hidden');
+    function closeSlotEditor() {
+      document.getElementById('slot-editor-modal').classList.add('hidden');
     }
 
     function saveSlotEditor() {
@@ -988,40 +815,43 @@
         const title = document.getElementById('slot-title-input').value.trim();
         const type = document.getElementById('slot-type-input').value.trim();
         const desc = document.getElementById('slot-desc-input').value.trim();
-        const rawUrl = document.getElementById('link-editor-input').value.trim();
+        const rawUrl = document.getElementById('slot-url-input').value.trim();
 
         academicSlots[editingIndex].title = title || academicSlots[editingIndex].title;
         academicSlots[editingIndex].type = type || academicSlots[editingIndex].type;
         academicSlots[editingIndex].desc = desc || academicSlots[editingIndex].desc;
         academicSlots[editingIndex].url = rawUrl ? (rawUrl.startsWith('http') ? rawUrl : `https://${rawUrl}`) : '';
-        localStorage.setItem('cedrick_academic_slots_v2', JSON.stringify(academicSlots));
+        localStorage.setItem(ACADEMIC_STORAGE_KEY, JSON.stringify(academicSlots));
         renderAcademicGrid();
-        showToast('Academic work slot saved!');
+        showToast('Academic work slot saved.');
       }
-      closeLinkEditor();
+      closeSlotEditor();
     }
 
     // --- Section 04: Reflections Local Draft Persistence ---
+    const REFLECTIONS_STORAGE_KEY = 'cedrick_reflections_draft_v3';
+
     function loadReflectionsDraft() {
-      const saved = JSON.parse(localStorage.getItem('cedrick_reflections_draft_v2') || 'null');
+      const saved = JSON.parse(localStorage.getItem(REFLECTIONS_STORAGE_KEY) || 'null');
       if (!saved) return;
-      document.getElementById('refl-lessons').value = saved.lessons || '';
-      document.getElementById('refl-goals').value = saved.goals || '';
-      document.getElementById('refl-commitment').value = saved.commitment || '';
+      document.getElementById('refl-foundation').value = saved.foundation || '';
+      document.getElementById('refl-transition').value = saved.transition || '';
+      document.getElementById('refl-readiness').value = saved.readiness || '';
       document.getElementById('refl-nextsteps').value = saved.nextsteps || '';
     }
 
     function saveReflectionsDraft() {
       const data = {
-        lessons: document.getElementById('refl-lessons').value,
-        goals: document.getElementById('refl-goals').value,
-        commitment: document.getElementById('refl-commitment').value,
+        foundation: document.getElementById('refl-foundation').value,
+        transition: document.getElementById('refl-transition').value,
+        readiness: document.getElementById('refl-readiness').value,
         nextsteps: document.getElementById('refl-nextsteps').value
       };
-      localStorage.setItem('cedrick_reflections_draft_v2', JSON.stringify(data));
-      showToast('Reflections draft saved!');
+      localStorage.setItem(REFLECTIONS_STORAGE_KEY, JSON.stringify(data));
+      showToast('Reflections saved to browser storage.');
     }
 
+    // Initialize Dynamic Sections on Load
     renderAcademicGrid();
     loadReflectionsDraft();
   </script>
