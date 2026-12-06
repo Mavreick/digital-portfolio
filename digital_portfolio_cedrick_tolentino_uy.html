@@ -64,7 +64,6 @@
       #academic,
       #reflections,
       #walkthrough-modal,
-      #slot-editor-modal,
       #toast {
         display: none !important;
       }
@@ -451,18 +450,96 @@
 
     <!-- 5. SECTION 03: EXEMPLARY ACADEMIC WORK -->
     <section id="academic" class="no-print scroll-mt-24 space-y-6">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-        <div>
-          <span class="text-[11px] font-bold tracking-widest uppercase text-indigo-600">SECTION 03</span>
-          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 mt-1">Exemplary Academic Work</h2>
-        </div>
-        <button onclick="resetAcademicSlots()" class="self-start sm:self-auto px-3.5 py-2 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-700 text-xs font-semibold shadow-sm transition-colors cursor-pointer">
-          Reset Slots
-        </button>
+      <div>
+        <span class="text-[11px] font-bold tracking-widest uppercase text-indigo-600">SECTION 03</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 mt-1">Exemplary Academic Work</h2>
       </div>
 
-      <!-- 3-Card Grid of Editable "To Be Added" Slots -->
-      <div id="academic-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+      <!-- 2-Column Showcase Grid: Live Web App Link First, Downloadable PDF Project Plan Second -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+        <!-- Card 1: ParkWatch — Live Web Application -->
+        <article class="bg-white rounded-2xl border border-slate-200/90 shadow-soft hover:-translate-y-0.5 hover:border-indigo-200 transition-all p-6 sm:p-8 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-bold tracking-wide uppercase">
+                01 &bull; Academic Capstone (2026) &bull; Live Web Application
+              </span>
+            </div>
+
+            <h3 class="font-display font-extrabold text-lg sm:text-xl text-slate-900 leading-snug">
+              ParkWatch &mdash; Cross-Barangay Violation Tracking System
+            </h3>
+
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              An OCR-assisted, web-based illegal parking reporting and cross-barangay violation tracking platform built with <strong class="text-slate-800 font-semibold">React</strong>, <strong class="text-slate-800 font-semibold">Express.js</strong>, and <strong class="text-slate-800 font-semibold">MySQL</strong>. Designed to streamline incident documentation, license plate capture, and multi-barangay enforcement coordination, I contributed across systems analysis, end-to-end user-flow evaluation, and integration testing across citizen reporting and barangay monitoring workflows.
+            </p>
+
+            <!-- Tech Stack & Contribution Pills -->
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">React</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Express.js</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">MySQL</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">OCR-Assisted Reporting</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Integration Testing</span>
+            </div>
+          </div>
+
+          <div class="pt-5 border-t border-slate-100 space-y-3">
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="https://parkwatch-capstone.web.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold shadow-sm transition-colors">
+                Visit Live Web App &#8599;
+              </a>
+            </div>
+            <p class="text-xs text-slate-500 break-all">
+              Live URL: <a href="https://parkwatch-capstone.web.app" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:underline font-medium">https://parkwatch-capstone.web.app</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 2: Lumino — Downloadable PDF Project Management Plan -->
+        <article class="bg-white rounded-2xl border border-slate-200/90 shadow-soft hover:-translate-y-0.5 hover:border-indigo-200 transition-all p-6 sm:p-8 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-[11px] font-bold tracking-wide uppercase">
+                02 &bull; Project Management Course &bull; 3rd Place Awardee
+              </span>
+              <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold tracking-wide uppercase">
+                Project Manager &amp; Presenter
+              </span>
+            </div>
+
+            <h3 class="font-display font-extrabold text-lg sm:text-xl text-slate-900 leading-snug">
+              Lumino: Enabling Remote Offline Learning in Indigenous Communities
+            </h3>
+
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              A comprehensive <strong class="text-slate-800 font-semibold">63-page Waterfall Project Management Plan</strong> for an offline-first, cross-platform Windows 10/11 and Android educational resource delivery application built to serve remote indigenous communities and partner NGOs. The document establishes full project lifecycle phases (Initiation through Final Review &amp; Closure), Scope, Schedule, and Cost Baselines (&#8369;1,535,000 approved budget), a detailed Work Breakdown Structure (WBS) &amp; WBS Dictionary, MoSCoW requirements traceability, and all <strong class="text-slate-800 font-semibold">10 subsidiary management plans</strong> (Stakeholder, Requirements, Scope, Schedule, Cost, Quality, Resource, Communications, Risk, and Procurement). Serving as <strong class="text-slate-800 font-semibold">Project Manager</strong>, I led plan coordination and formally presented the proposal in class, earning <strong class="text-indigo-700 font-semibold">3rd Place</strong> in our Project Management course.
+            </p>
+
+            <!-- Key Highlight Pills -->
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-900 text-xs font-semibold">3rd Place &mdash; Project Management Class</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Project Manager &amp; Class Presenter</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">63-Page Complete PM Plan</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">10 Subsidiary Management Plans</span>
+            </div>
+          </div>
+
+          <div class="pt-5 border-t border-slate-100 flex flex-wrap items-center gap-3">
+            <a href="Lumino Project Management Plan (1).pdf" download="Lumino_Project_Management_Plan.pdf" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-indigo-600 text-white text-xs font-semibold shadow-sm transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              Download Project Plan (PDF)
+            </a>
+            <a href="Lumino Project Management Plan (1).pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 text-xs font-semibold transition-colors">
+              Open PDF &#8599;
+            </a>
+          </div>
+        </article>
+
+      </div>
     </section>
 
     <!-- 6. SECTION 04: REFLECTIONS ON COLLEGE LIFE -->
@@ -472,9 +549,14 @@
           <span class="text-[11px] font-bold tracking-widest uppercase text-indigo-600">SECTION 04</span>
           <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 mt-1">Reflections on College Life</h2>
         </div>
-        <button onclick="saveReflectionsDraft()" class="self-start sm:self-auto inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold shadow-sm transition-colors cursor-pointer">
-          Save Reflections
-        </button>
+        <div class="flex flex-wrap items-center gap-2.5 self-start sm:self-auto">
+          <button onclick="saveReflectionsDraft()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold shadow-sm transition-colors cursor-pointer">
+            Save Draft
+          </button>
+          <button onclick="clearReflectionsDraft()" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-700 text-xs font-semibold shadow-sm transition-colors cursor-pointer">
+            Clear
+          </button>
+        </div>
       </div>
 
       <!-- Structured Reflection Cards with Editable Textareas -->
@@ -484,7 +566,7 @@
             <h3 class="font-display font-bold text-base text-slate-900">BS-IS Academic Foundation</h3>
             <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[11px] font-bold">To Be Added</span>
           </div>
-          <textarea id="refl-foundation" rows="4" placeholder="To Be Added — Reflect on how your BS Information Systems coursework, systems analysis, and collaborative projects prepared you for real-world software delivery..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
+          <textarea id="refl-foundation" oninput="autoSaveReflectionsDraft()" rows="4" placeholder="To Be Added — Reflect on how your BS Information Systems coursework, systems analysis, and collaborative projects prepared you for real-world software delivery..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
         </div>
 
         <div class="bg-white rounded-2xl border border-slate-200/90 shadow-soft p-5 space-y-2.5">
@@ -492,7 +574,7 @@
             <h3 class="font-display font-bold text-base text-slate-900">Internship Transition &amp; Growth</h3>
             <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[11px] font-bold">To Be Added</span>
           </div>
-          <textarea id="refl-transition" rows="4" placeholder="To Be Added — Share key lessons from transitioning from classroom concepts to 436.0 hours of onsite QA testing on VetAssist at Endsofttech Web Solutions..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
+          <textarea id="refl-transition" oninput="autoSaveReflectionsDraft()" rows="4" placeholder="To Be Added — Share key lessons from transitioning from classroom concepts to 436.0 hours of onsite QA testing on VetAssist at Endsofttech Web Solutions..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
         </div>
 
         <div class="bg-white rounded-2xl border border-slate-200/90 shadow-soft p-5 space-y-2.5">
@@ -500,7 +582,7 @@
             <h3 class="font-display font-bold text-base text-slate-900">Career Readiness &amp; QA Goals</h3>
             <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[11px] font-bold">To Be Added</span>
           </div>
-          <textarea id="refl-readiness" rows="4" placeholder="To Be Added — Outline your career goals as an aspiring Quality Assurance & Information Systems specialist and your commitment to software quality..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
+          <textarea id="refl-readiness" oninput="autoSaveReflectionsDraft()" rows="4" placeholder="To Be Added — Outline your career goals as an aspiring Quality Assurance & Information Systems specialist and your commitment to software quality..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
         </div>
 
         <div class="bg-white rounded-2xl border border-slate-200/90 shadow-soft p-5 space-y-2.5">
@@ -508,7 +590,7 @@
             <h3 class="font-display font-bold text-base text-slate-900">Next Steps &amp; Continuous Learning</h3>
             <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[11px] font-bold">To Be Added</span>
           </div>
-          <textarea id="refl-nextsteps" rows="4" placeholder="To Be Added — Detail your post-practicum milestones, automation testing roadmap, and transition into the IT industry..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
+          <textarea id="refl-nextsteps" oninput="autoSaveReflectionsDraft()" rows="4" placeholder="To Be Added — Detail your post-practicum milestones, automation testing roadmap, and transition into the IT industry..." class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white p-3 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-all"></textarea>
         </div>
       </div>
     </section>
@@ -549,38 +631,6 @@
             Next Stage &rarr;
           </button>
         </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Inline Slot Editor Modal (Section 03) -->
-  <div id="slot-editor-modal" onclick="handleModalBackdropClick(event, 'slot-editor-modal')" class="no-print hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl max-w-lg w-full border border-slate-200 shadow-2xl overflow-hidden">
-      <div class="bg-slate-900 text-white px-6 py-4 flex items-center justify-between">
-        <h3 class="font-display font-bold text-base">Edit Exemplary Academic Work Slot</h3>
-        <button onclick="closeSlotEditor()" aria-label="Close Slot Editor" class="text-slate-400 hover:text-white text-2xl leading-none px-2 py-1 cursor-pointer">&times;</button>
-      </div>
-      <div class="p-6 space-y-4">
-        <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">Project / Artifact Title</label>
-          <input id="slot-title-input" type="text" placeholder="e.g., ParkWatch Capstone System / Systems Integration Case Study" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
-        </div>
-        <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">Course / Work Type</label>
-          <input id="slot-type-input" type="text" placeholder="e.g., Academic Capstone / Individual Coursework" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
-        </div>
-        <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">Summary &amp; Key Contributions</label>
-          <textarea id="slot-desc-input" rows="3" placeholder="Describe the system objectives, methodology, and your role..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
-        </div>
-        <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">External Artifact URL (Optional)</label>
-          <input id="slot-url-input" type="url" placeholder="https://drive.google.com/..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
-        </div>
-      </div>
-      <div class="bg-slate-50 px-6 py-3.5 border-t border-slate-200 flex justify-end gap-2">
-        <button onclick="closeSlotEditor()" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-xs font-semibold hover:bg-slate-100 cursor-pointer">Cancel</button>
-        <button onclick="saveSlotEditor()" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-500 cursor-pointer">Save Slot</button>
       </div>
     </div>
   </div>
@@ -727,132 +777,62 @@
     document.addEventListener('keydown', (event) => {
       if (event.key === 'Escape') {
         closeWalkthroughModal();
-        closeSlotEditor();
         closeMobileMenu();
       }
     });
 
-    // --- Section 03: Exemplary Academic Work ("To Be Added" Slots) ---
-    const ACADEMIC_STORAGE_KEY = 'cedrick_academic_slots_v3';
+    // --- Section 04: Reflections Local Draft Auto-Save & Controls ---
+    const REFLECTIONS_STORAGE_KEY = 'cedrick_reflections_draft_v4';
 
-    function getDefaultAcademicSlots() {
-      return [
-        {
-          title: 'Academic Work #1 (To Be Added)',
-          type: 'Individual / Group Coursework',
-          desc: 'To Be Added — Click "Edit Slot" to enter your Capstone Project, Case Study, Systems Analysis Report, or Web Application details.',
-          url: ''
-        },
-        {
-          title: 'Academic Work #2 (To Be Added)',
-          type: 'Individual / Group Coursework',
-          desc: 'To Be Added — Click "Edit Slot" to document your course deliverable summary, methodologies applied, and artifact link.',
-          url: ''
-        },
-        {
-          title: 'Academic Work #3 (To Be Added)',
-          type: 'Individual / Group Coursework',
-          desc: 'To Be Added — Click "Edit Slot" whenever you are ready to populate this academic portfolio slot.',
-          url: ''
-        }
-      ];
-    }
-
-    let academicSlots = JSON.parse(localStorage.getItem(ACADEMIC_STORAGE_KEY) || 'null') || getDefaultAcademicSlots();
-
-    function renderAcademicGrid() {
-      const grid = document.getElementById('academic-grid');
-      grid.innerHTML = academicSlots.map((slot, idx) => {
-        const isPopulated = Boolean(slot.url || !slot.title.includes('(To Be Added)'));
-        return `
-          <div class="bg-white rounded-2xl border-2 border-dashed border-slate-300 hover:border-indigo-400 transition-all p-6 flex flex-col justify-between space-y-5">
-            <div class="space-y-3">
-              <div class="flex items-center justify-between gap-2">
-                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">${slot.type || 'Academic Work'}</span>
-                <span class="px-2.5 py-0.5 rounded-full ${isPopulated ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-800'} text-[11px] font-bold">
-                  ${isPopulated ? 'Updated' : 'To Be Added'}
-                </span>
-              </div>
-              <h3 class="font-display font-bold text-base sm:text-lg text-slate-900">${slot.title}</h3>
-              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${slot.desc}</p>
-            </div>
-            <div class="pt-4 border-t border-slate-100 space-y-2">
-              <button onclick="openSlotEditor(${idx})" class="w-full px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold transition-colors cursor-pointer">
-                Edit Slot
-              </button>
-              ${slot.url ? `<a href="${slot.url}" target="_blank" rel="noopener noreferrer" class="block w-full text-center px-3.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 text-xs font-bold transition-colors">View Artifact Link &#8599;</a>` : ''}
-            </div>
-          </div>
-        `;
-      }).join('');
-    }
-
-    function resetAcademicSlots() {
-      academicSlots = getDefaultAcademicSlots();
-      localStorage.setItem(ACADEMIC_STORAGE_KEY, JSON.stringify(academicSlots));
-      renderAcademicGrid();
-      showToast('Academic work slots reset to default.');
-    }
-
-    let editingIndex = null;
-
-    function openSlotEditor(idx) {
-      editingIndex = idx;
-      const item = academicSlots[idx];
-      document.getElementById('slot-title-input').value = item.title || '';
-      document.getElementById('slot-type-input').value = item.type || '';
-      document.getElementById('slot-desc-input').value = item.desc || '';
-      document.getElementById('slot-url-input').value = item.url || '';
-      document.getElementById('slot-editor-modal').classList.remove('hidden');
-    }
-
-    function closeSlotEditor() {
-      document.getElementById('slot-editor-modal').classList.add('hidden');
-    }
-
-    function saveSlotEditor() {
-      if (editingIndex !== null) {
-        const title = document.getElementById('slot-title-input').value.trim();
-        const type = document.getElementById('slot-type-input').value.trim();
-        const desc = document.getElementById('slot-desc-input').value.trim();
-        const rawUrl = document.getElementById('slot-url-input').value.trim();
-
-        academicSlots[editingIndex].title = title || academicSlots[editingIndex].title;
-        academicSlots[editingIndex].type = type || academicSlots[editingIndex].type;
-        academicSlots[editingIndex].desc = desc || academicSlots[editingIndex].desc;
-        academicSlots[editingIndex].url = rawUrl ? (rawUrl.startsWith('http') ? rawUrl : `https://${rawUrl}`) : '';
-        localStorage.setItem(ACADEMIC_STORAGE_KEY, JSON.stringify(academicSlots));
-        renderAcademicGrid();
-        showToast('Academic work slot saved.');
-      }
-      closeSlotEditor();
-    }
-
-    // --- Section 04: Reflections Local Draft Persistence ---
-    const REFLECTIONS_STORAGE_KEY = 'cedrick_reflections_draft_v3';
-
-    function loadReflectionsDraft() {
-      const saved = JSON.parse(localStorage.getItem(REFLECTIONS_STORAGE_KEY) || 'null');
-      if (!saved) return;
-      document.getElementById('refl-foundation').value = saved.foundation || '';
-      document.getElementById('refl-transition').value = saved.transition || '';
-      document.getElementById('refl-readiness').value = saved.readiness || '';
-      document.getElementById('refl-nextsteps').value = saved.nextsteps || '';
-    }
-
-    function saveReflectionsDraft() {
-      const data = {
+    function getReflectionsPayload() {
+      return {
         foundation: document.getElementById('refl-foundation').value,
         transition: document.getElementById('refl-transition').value,
         readiness: document.getElementById('refl-readiness').value,
         nextsteps: document.getElementById('refl-nextsteps').value
       };
-      localStorage.setItem(REFLECTIONS_STORAGE_KEY, JSON.stringify(data));
-      showToast('Reflections saved to browser storage.');
     }
 
-    // Initialize Dynamic Sections on Load
-    renderAcademicGrid();
+    function loadReflectionsDraft() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(REFLECTIONS_STORAGE_KEY) || 'null');
+        if (!saved) return;
+        document.getElementById('refl-foundation').value = saved.foundation || '';
+        document.getElementById('refl-transition').value = saved.transition || '';
+        document.getElementById('refl-readiness').value = saved.readiness || '';
+        document.getElementById('refl-nextsteps').value = saved.nextsteps || '';
+      } catch (e) {
+        console.error('Failed to load reflection draft:', e);
+      }
+    }
+
+    function autoSaveReflectionsDraft() {
+      try {
+        localStorage.setItem(REFLECTIONS_STORAGE_KEY, JSON.stringify(getReflectionsPayload()));
+      } catch (e) {
+        console.error('Failed to auto-save reflection draft:', e);
+      }
+    }
+
+    function saveReflectionsDraft() {
+      autoSaveReflectionsDraft();
+      showToast('Reflections draft saved to browser storage.');
+    }
+
+    function clearReflectionsDraft() {
+      document.getElementById('refl-foundation').value = '';
+      document.getElementById('refl-transition').value = '';
+      document.getElementById('refl-readiness').value = '';
+      document.getElementById('refl-nextsteps').value = '';
+      try {
+        localStorage.removeItem(REFLECTIONS_STORAGE_KEY);
+      } catch (e) {
+        console.error('Failed to clear reflection draft:', e);
+      }
+      showToast('Reflections cleared.');
+    }
+
+    // Initialize Reflections on Load
     loadReflectionsDraft();
   </script>
 </body>
